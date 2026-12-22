@@ -57,4 +57,6 @@ systemctl --user daemon-reload && systemctl --user enable --now hue-connector
 
 ## License
 
-MIT. © 2026 Zenith Rifle <bridge@fmhy.bid>
+New license grants for owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Previously granted rights and third-party license terms remain unaffected.
+
+© 2026 Zenith Rifle <bridge@fmhy.bid>
